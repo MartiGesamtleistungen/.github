@@ -1,6 +1,6 @@
 <!-- Logo: Marti-Gesamtleistungen_links_RGB (Punkt links, da linksbündig) – Version MIT weissem Hintergrund verwenden, nicht transparent -->
 <a href="https://www.marti-gesamtleistungen.ch/">
-  <img src="https://raw.githubusercontent.com/MartiGesamtleistungen/.github/main/profile/assets/Marti-Gesamtleistungen_links_RGB.png" alt="Marti Gesamtleistungen" height="64">
+  <img src="https://raw.githubusercontent.com/MartiGesamtleistungen/.github/main/profile/assets/Marti-Gesamtleistungen_rechts_RGB.png" alt="Marti Gesamtleistungen" height="64">
 </a>
 
 <img src="https://raw.githubusercontent.com/MartiGesamtleistungen/.github/main/profile/assets/marti-linie.svg" width="100%" height="6" alt="">
